@@ -1,0 +1,843 @@
+# game.libretro.xemu language file
+# Addon Name: game.libretro.xemu
+# Addon id: game.libretro.xemu
+# Addon Provider: libretro
+msgid ""
+msgstr ""
+"Project-Id-Version: game.libretro.xemu\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: 2026-12-22 01:38i\n"
+"PO-Revision-Date: 2026-12-22 01:38i\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: English (United Kingdom) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-xemu/en_gb/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_gb\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "Addon Summary"
+msgid "Microsoft - Xbox / Sega Chihiro (xemu)"
+msgstr ""
+
+msgctxt "Addon Description"
+msgid ""
+msgstr ""
+
+# Empty string with ID 30000
+
+msgctxt "#30001"
+msgid "System (Restart)"
+msgstr ""
+
+msgctxt "#30002"
+msgid "The machine itself: memory, network, boot and language. Taken when the content starts (Trim HDD on Close when it closes)."
+msgstr ""
+
+msgctxt "#30003"
+msgid "CPU Core (Restart)"
+msgstr ""
+
+msgctxt "#30004"
+msgid "How the game's x86 code is run. \"Recompiler\" translates it, on every host. \"Direct x86\" (experimental) runs the game's code as its own instructions on x86-64 hosts, floating point included, with the game's memory mapped by the host's MMU, and leaves the rest to the recompiler. Its floating point is the processor's own, which the recompiler's is with Hard FPU off. Needs Linux, or Windows 10 1803 or newer; otherwise the recompiler is used. Restart RetroArch after changing it."
+msgstr ""
+
+msgctxt "#30005"
+msgid "Recompiler"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Direct x86 (Experimental)"
+msgstr ""
+
+msgctxt "#30007"
+msgid "CPU Boost (Restart)"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Faster paths for the guest CPU and the audio processor: native SSE and a wider jump cache. Turn it off if a game misbehaves. Taken when the content starts."
+msgstr ""
+
+msgctxt "#30009"
+msgid "Enabled"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Disabled"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Hardware FPU Emulation (Restart)"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Use host FPU for x87 emulation. Faster but may have minor inaccuracies. Taken when the content starts."
+msgstr ""
+
+msgctxt "#30013"
+msgid "System Memory (MB)"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Amount of the Xbox's system RAM. 64 MB is standard; 128 MB is used by debug kits. A Sega Chihiro always has 128 MB, whatever this says."
+msgstr ""
+
+msgctxt "#30015"
+msgid "64 MB"
+msgstr ""
+
+msgctxt "#30016"
+msgid "128 MB"
+msgstr ""
+
+msgctxt "#30017"
+msgid "Network Backend"
+msgstr ""
+
+msgctxt "#30018"
+msgid "Enable network support for Xbox games with LAN/System Link features. NAT backend provides basic connectivity."
+msgstr ""
+
+msgctxt "#30019"
+msgid "NAT"
+msgstr ""
+
+msgctxt "#30020"
+msgid "Skip Boot Animation"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Skip the Xbox boot animation."
+msgstr ""
+
+msgctxt "#30022"
+msgid "System Language"
+msgstr ""
+
+msgctxt "#30023"
+msgid "The language the console's settings give games, in place of the dashboard's setting. Auto is RetroArch's language when the Xbox has it, English otherwise."
+msgstr ""
+
+msgctxt "#30024"
+msgid "Auto"
+msgstr ""
+
+msgctxt "#30025"
+msgid "English"
+msgstr ""
+
+msgctxt "#30026"
+msgid "Japanese"
+msgstr ""
+
+msgctxt "#30027"
+msgid "German"
+msgstr ""
+
+msgctxt "#30028"
+msgid "French"
+msgstr ""
+
+msgctxt "#30029"
+msgid "Spanish"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Italian"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Korean"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Chinese"
+msgstr ""
+
+msgctxt "#30033"
+msgid "Portuguese"
+msgstr ""
+
+msgctxt "#30034"
+msgid "Trim HDD on Close"
+msgstr ""
+
+msgctxt "#30035"
+msgid "When the content closes, empties the cache partitions X, Y and Z of the common hard disk image (xbox_hdd.qcow2) and rewrites it without unused space, so the file shrinks. Games keep their caches in images of their own (system/xemu/cache) and do not use those partitions any more; this does not touch them: a game's cache is cleared by deleting its file there. The saves on E: and F: stay. Needs as much free space as the image's data for a moment. Skipped while the image holds a savestate. Done when the content closes, not at its next start."
+msgstr ""
+
+msgctxt "#30036"
+msgid "Video"
+msgstr ""
+
+msgctxt "#30037"
+msgid "Configure video rendering settings."
+msgstr ""
+
+msgctxt "#30038"
+msgid "Graphics API (Restart)"
+msgstr ""
+
+msgctxt "#30039"
+msgid "The renderer the emulated GPU is drawn with. Vulkan is the default; OpenGL is the fallback for drivers where Vulkan misbehaves. Takes effect after RetroArch is restarted. Android always uses Vulkan, macOS always OpenGL."
+msgstr ""
+
+msgctxt "#30040"
+msgid "Vulkan"
+msgstr ""
+
+msgctxt "#30041"
+msgid "OpenGL"
+msgstr ""
+
+msgctxt "#30042"
+msgid "Vulkan Fast Paths (Restart)"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Currently only confirmed to work on Nvidia graphics cards, broken on AMD. Affects shader compilation speed on Vulkan. \"All\" is the fastest but can crash some games. \"Auto\" is None on AMD graphics cards and All on others."
+msgstr ""
+
+msgctxt "#30044"
+msgid "All"
+msgstr ""
+
+msgctxt "#30045"
+msgid "No Pipeline Libraries"
+msgstr ""
+
+msgctxt "#30046"
+msgid "No Dynamic States"
+msgstr ""
+
+msgctxt "#30047"
+msgid "None"
+msgstr ""
+
+msgctxt "#30048"
+msgid "Asynchronous Pipelines (Vulkan)"
+msgstr ""
+
+msgctxt "#30049"
+msgid "Draws whose shaders or pipelines are still being compiled are skipped instead of waiting for them. Removes most first-time stutter, objects appear a little later. On the first start of a game, something it draws only once can stay missing or wrong; from the next start on, what was compiled before is used at once. Needs the pipeline libraries of Vulkan Fast Paths."
+msgstr ""
+
+msgctxt "#30050"
+msgid "System Aspect Ratio (Restart)"
+msgstr ""
+
+msgctxt "#30051"
+msgid "The display shape the console's video settings report to games, in place of the dashboard's setting. At 16:9, games that support widescreen run in widescreen; at 4:3 they run in 4:3. Set it to the shape of your display. Letterbox is the dashboard's 4:3 with widescreen games letterboxed."
+msgstr ""
+
+msgctxt "#30052"
+msgid "4:3"
+msgstr ""
+
+msgctxt "#30053"
+msgid "16:9"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Letterbox"
+msgstr ""
+
+msgctxt "#30055"
+msgid "Core Aspect Ratio"
+msgstr ""
+
+msgctxt "#30056"
+msgid "The shape the picture is shown in. Best kept at Auto, which follows the game: 16:9 when the console is set to widescreen (System Aspect Ratio or the dashboard) and the game renders 16:9, or when a widescreen patch (Widescreen or 16-9 in its name) is on; 4:3 otherwise and on a Chihiro. 16:9 stretches a 4:3 game to widescreen."
+msgstr ""
+
+msgctxt "#30057"
+msgid "Crop Overscan"
+msgstr ""
+
+msgctxt "#30058"
+msgid "Some games draw a 448-line picture inside the Xbox's 480 lines, with black bars above and below, a few also a narrower one with bars at the sides. Auto crops the bars of the games on the core's list of such games and stretches the rest to the full frame, keeping the aspect ratio."
+msgstr ""
+
+msgctxt "#30059"
+msgid "Off"
+msgstr ""
+
+msgctxt "#30060"
+msgid "Internal Resolution Scale (Restart)"
+msgstr ""
+
+msgctxt "#30061"
+msgid "Scales the internal rendering resolution. Higher values improve quality but reduce performance."
+msgstr ""
+
+msgctxt "#30062"
+msgid "1x (640x480)"
+msgstr ""
+
+msgctxt "#30063"
+msgid "2x (1280x960)"
+msgstr ""
+
+msgctxt "#30064"
+msgid "3x (1920x1440)"
+msgstr ""
+
+msgctxt "#30065"
+msgid "4x (2560x1920)"
+msgstr ""
+
+msgctxt "#30066"
+msgid "5x (3200x2400)"
+msgstr ""
+
+msgctxt "#30067"
+msgid "6x (3840x2880)"
+msgstr ""
+
+msgctxt "#30068"
+msgid "7x (4480x3360)"
+msgstr ""
+
+msgctxt "#30069"
+msgid "8x (5120x3840)"
+msgstr ""
+
+msgctxt "#30070"
+msgid "9x (5760x4320)"
+msgstr ""
+
+msgctxt "#30071"
+msgid "10x (6400x4800)"
+msgstr ""
+
+msgctxt "#30072"
+msgid "Upscaling Threshold"
+msgstr ""
+
+msgctxt "#30073"
+msgid "With an Internal Resolution Scale above 1x, render targets whose larger side is at or below this size are drawn at 1x. Small buffers such as bloom, glow or reflection passes then match the original look instead of turning into sharp, blocky artifacts. Vulkan only. Changing it rebuilds the render targets."
+msgstr ""
+
+msgctxt "#30074"
+msgid "OFF"
+msgstr ""
+
+msgctxt "#30075"
+msgid "16"
+msgstr ""
+
+msgctxt "#30076"
+msgid "32"
+msgstr ""
+
+msgctxt "#30077"
+msgid "64"
+msgstr ""
+
+msgctxt "#30078"
+msgid "96"
+msgstr ""
+
+msgctxt "#30079"
+msgid "128"
+msgstr ""
+
+msgctxt "#30080"
+msgid "160"
+msgstr ""
+
+msgctxt "#30081"
+msgid "192"
+msgstr ""
+
+msgctxt "#30082"
+msgid "256"
+msgstr ""
+
+msgctxt "#30083"
+msgid "320"
+msgstr ""
+
+msgctxt "#30084"
+msgid "384"
+msgstr ""
+
+msgctxt "#30085"
+msgid "448"
+msgstr ""
+
+msgctxt "#30086"
+msgid "512"
+msgstr ""
+
+msgctxt "#30087"
+msgid "640"
+msgstr ""
+
+msgctxt "#30088"
+msgid "720"
+msgstr ""
+
+msgctxt "#30089"
+msgid "Texture Filtering"
+msgstr ""
+
+msgctxt "#30090"
+msgid "How textures are filtered, at any Internal Resolution Scale. \"Auto\" uses the filter the game asks for. \"Nearest Neighbor\" reads every texture without filtering, magnified and minified (mipmaps stay), except the game's own render targets (bloom, blur, the 3D picture): a test switch to tell artifacts caused by bilinear sampling, such as at texture edges, from the rest. Vulkan only."
+msgstr ""
+
+msgctxt "#30091"
+msgid "Nearest Neighbor"
+msgstr ""
+
+msgctxt "#30092"
+msgid "Anisotropic Filtering"
+msgstr ""
+
+msgctxt "#30093"
+msgid "The least anisotropic filtering the game's smoothly filtered textures get, which keeps textures at a slant sharp. Native leaves the game's own, which for most Xbox games is none."
+msgstr ""
+
+msgctxt "#30094"
+msgid "Native"
+msgstr ""
+
+msgctxt "#30095"
+msgid "2x"
+msgstr ""
+
+msgctxt "#30096"
+msgid "4x"
+msgstr ""
+
+msgctxt "#30097"
+msgid "8x"
+msgstr ""
+
+msgctxt "#30098"
+msgid "16x"
+msgstr ""
+
+msgctxt "#30099"
+msgid "Debug"
+msgstr ""
+
+msgctxt "#30100"
+msgid "The profiler and switches for finding what slows a game down or breaks it: the CPU and GPU fast paths and the renderer's details. Best left as they are otherwise."
+msgstr ""
+
+msgctxt "#30101"
+msgid "Profiler (F10)"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Shows its lines in the top left corner. FPS: the frames per second the game shows, as in standalone xemu's video debug overlay, over its last 60 frames. GPU: the frame rate the game could reach from the time it takes to draw a frame (standalone's MSPF), averaged over its last 60 frames and updated every 20 frames; valid only when the GPU is what limits the game. NV2A IDLE: the share of time since the profiler was turned on that the GPU thread waited for the game to send work; high while the frame rate is below the game's target means the CPU is what limits it. DRAW: the draw calls the game's frame takes, averaged over 20 frames. F10 on the keyboard turns the profiler on or off, and each time it comes on NV2A IDLE starts over. With one of the Profiler options below on, turning the profiler off writes a file to system/xemu/<commit> <game>.txt (the same run again overwrites it): the core's version, the game, the settings that matter for speed and the run's average FPS, GPU, NV2A IDLE and draws per frame, then what those options add. With none of them on, there is only the overlay and no file. While on, the core also writes to RetroArch's log every 300 runs how the guest's frames and the frontend's runs lined up. Takes effect right away."
+msgstr ""
+
+msgctxt "#30103"
+msgid "Profiler: vCPU"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Windows: with the profiler on, the core samples where the CPU emulation spends its time (this slows it slightly), and when it goes off writes the shares to RetroArch's log and every sample to the profile file. Read when the profiler comes on."
+msgstr ""
+
+msgctxt "#30105"
+msgid "Profiler: PFIFO/PGRAPH"
+msgstr ""
+
+msgctxt "#30106"
+msgid "Windows: with the profiler on, the GPU thread (the pushbuffer and the renderer) is sampled beside the CPU emulation, and the profile file gets its section after the CPU's: where it spends its time and what it waits for. Read when the profiler comes on."
+msgstr ""
+
+msgctxt "#30107"
+msgid "Profiler: Renderer Counters"
+msgstr ""
+
+msgctxt "#30108"
+msgid "The profile file ends with the renderer's counters per second over the run: draws, pipeline and shader binds, texture uploads, surface downloads, syncs with the host GPU and why."
+msgstr ""
+
+msgctxt "#30109"
+msgid "Profiler: Missed Render Targets"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Vulkan: the profile file lists the textures that sit on memory the game renders into but are not taken from that render target (they go through RAM instead, which is slow), each case once with its count and the texture's and the render target's address, format, size and pitch."
+msgstr ""
+
+msgctxt "#30111"
+msgid "Profiler: Surface Downloads and Uploads"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Vulkan: the profile file lists the render targets read back into RAM and written back to the GPU, by the part of the renderer that asked for it, with each render target's address, size and format. Also the render targets evicted, with why and the target that replaced them, and every 2D image blit (the GPU's blitter, NV09F): copied on the GPU at the internal resolution, or the CPU way at 1x and why."
+msgstr ""
+
+msgctxt "#30113"
+msgid "Profiler: Frame Pacing"
+msgstr ""
+
+msgctxt "#30114"
+msgid "With the profiler on, the core records the time of every frame the game flips and of every frame it hands to RetroArch, with how many new game frames each showed, when its run began and how long it waited for the game and the renderer. The profile file gets the intervals' histograms, the longest ones, and every frame. Read when the profiler comes on."
+msgstr ""
+
+msgctxt "#30115"
+msgid "Profiler: Game Cache Disk"
+msgstr ""
+
+msgctxt "#30116"
+msgid "The profile file ends with what the game did with its cache partitions X, Y and Z over the run, in MB each: read, read where its cache image holds nothing (never written, as when a game does not find the cache it wrote before), written and zeroed."
+msgstr ""
+
+msgctxt "#30117"
+msgid "Display Between Commands"
+msgstr ""
+
+msgctxt "#30118"
+msgid "On: the frame for RetroArch is drawn as soon as RetroArch asks for it, between two of the game's commands. Off: it waits until the renderer has gone through the rest of the commands the game has already queued, often most of the next frame, so a finished frame can be shown late."
+msgstr ""
+
+msgctxt "#30119"
+msgid "Vulkan: Internal Queue (Restart)"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Off: when the GPU has a second queue in RetroArch's queue family, the renderer submits its work there, so it doesn't wait while RetroArch presents. On: it shares RetroArch's own queue, for tools that capture a frame (RenderDoc) and may not handle two queues. Taken when the content starts."
+msgstr ""
+
+msgctxt "#30121"
+msgid "Vulkan: Device Lost Report (Restart)"
+msgstr ""
+
+msgctxt "#30122"
+msgid "When the GPU is lost (VK_ERROR_DEVICE_LOST), writes system/xemu/xemu_device_lost.txt: the call that failed, the last submits, and the work the GPU was doing when it was lost. The renderer marks every draw, clear, upload, conversion and render pass in GPU memory for it (AMD buffer markers, Nvidia checkpoints), and adds the driver's fault description where it has one. Slows rendering a little. Taken when the content starts."
+msgstr ""
+
+msgctxt "#30123"
+msgid "Fog Carryover"
+msgstr ""
+
+msgctxt "#30124"
+msgid "The fog value a vertex program leaves is carried over to the next draw, as on the Xbox. Only a few games need it (Blade II's shadow colour, the FIFA and Madden games); it runs each vertex program on the CPU after every draw and costs speed in games with many draws (PGR). Auto turns it on for the games known to need it, On for every game. Takes effect right away."
+msgstr ""
+
+msgctxt "#30125"
+msgid "Half-Pixel Offset"
+msgstr ""
+
+msgctxt "#30126"
+msgid "With an Internal Resolution Scale above 1x, the corners of flat 2D primitives (UI, menus, full-screen images and passes) that the game put on a half pixel are moved so their edges cover the pixels they cover at 1x: no thin seams, gaps or doubled lines at bars, letterboxes and screen-aligned images. The texture stays where it is. Changing it compiles new shaders."
+msgstr ""
+
+msgctxt "#30127"
+msgid "ON"
+msgstr ""
+
+msgctxt "#30128"
+msgid "Native 2D Sampling"
+msgstr ""
+
+msgctxt "#30129"
+msgid "With an Internal Resolution Scale above 1x, flat unrotated 2D draws (UI, menus, text, full-screen images) read their textures at the centre of the original 1x pixel, so they show the texels the game shows at 1x: no text half a pixel off, no neighbouring images of a texture atlas bleeding into the edges. The game's own render targets and additively blended effects (glare, lights) are read as the game asks. Changing it compiles new shaders."
+msgstr ""
+
+msgctxt "#30130"
+msgid "Audio"
+msgstr ""
+
+msgctxt "#30131"
+msgid "Configure audio emulation settings."
+msgstr ""
+
+msgctxt "#30132"
+msgid "Audio Thread (Restart)"
+msgstr ""
+
+msgctxt "#30133"
+msgid "Hands the sound to RetroArch's audio thread as the APU mixes it, as standalone plays it, instead of a frame's worth each frame: the sound keeps going while frames stall, as while shaders compile. RetroArch builds from before November 2026 slow their menu down with it when Menu Frame Rate (Frame Throttle) is Display Rate; there, set it to Content Rate."
+msgstr ""
+
+msgctxt "#30134"
+msgid "APU DSP Emulation"
+msgstr ""
+
+msgctxt "#30135"
+msgid "Emulates the APU's DSP, which plays the games' effects, reverb and much of their music: without it the sound is flat. Takes effect right away."
+msgstr ""
+
+msgctxt "#30136"
+msgid "HRTF"
+msgstr ""
+
+msgctxt "#30137"
+msgid "Positions the 3D voices of games that use them with head-related transfer functions, as on the console, for headphones and stereo speakers."
+msgstr ""
+
+msgctxt "#30138"
+msgid "Voice Processor Threads (Restart)"
+msgstr ""
+
+msgctxt "#30139"
+msgid "Threads the audio voice processor mixes the voices on. Auto uses one per CPU core."
+msgstr ""
+
+msgctxt "#30140"
+msgid "1"
+msgstr ""
+
+msgctxt "#30141"
+msgid "2"
+msgstr ""
+
+msgctxt "#30142"
+msgid "4"
+msgstr ""
+
+msgctxt "#30143"
+msgid "8"
+msgstr ""
+
+msgctxt "#30144"
+msgid "Controls"
+msgstr ""
+
+msgctxt "#30145"
+msgid "Rumble and the sticks' dead zone, per player."
+msgstr ""
+
+msgctxt "#30146"
+msgid "Rumble (Player 1)"
+msgstr ""
+
+msgctxt "#30147"
+msgid "Player 1's pad rumbles, from the Xbox games and from a Chihiro racing game's force feedback. Off, none of either."
+msgstr ""
+
+msgctxt "#30148"
+msgid "Rumble (Player 2)"
+msgstr ""
+
+msgctxt "#30149"
+msgid "Player 2's pad rumbles, from the Xbox games and from a Chihiro racing game's force feedback. Off, none of either."
+msgstr ""
+
+msgctxt "#30150"
+msgid "Analog Dead Zone (Player 1)"
+msgstr ""
+
+msgctxt "#30151"
+msgid "How far player 1's sticks can be pushed before the game sees it, both sticks, on the Xbox and the Chihiro alike; the rest of the travel is scaled up to full."
+msgstr ""
+
+msgctxt "#30152"
+msgid "0%"
+msgstr ""
+
+msgctxt "#30153"
+msgid "5%"
+msgstr ""
+
+msgctxt "#30154"
+msgid "10%"
+msgstr ""
+
+msgctxt "#30155"
+msgid "15%"
+msgstr ""
+
+msgctxt "#30156"
+msgid "20%"
+msgstr ""
+
+msgctxt "#30157"
+msgid "25%"
+msgstr ""
+
+msgctxt "#30158"
+msgid "30%"
+msgstr ""
+
+msgctxt "#30159"
+msgid "Analog Dead Zone (Player 2)"
+msgstr ""
+
+msgctxt "#30160"
+msgid "How far player 2's sticks can be pushed before the game sees it, both sticks, on the Xbox and the Chihiro alike; the rest of the travel is scaled up to full."
+msgstr ""
+
+msgctxt "#30161"
+msgid "Sega Chihiro"
+msgstr ""
+
+msgctxt "#30162"
+msgid "The Sega Chihiro arcade games: free play, the gun games' aim and the racing games' force feedback."
+msgstr ""
+
+msgctxt "#30163"
+msgid "Free Play (Restart)"
+msgstr ""
+
+msgctxt "#30164"
+msgid "Starts Sega Chihiro games in free play, without coins. Off, Select inserts a coin."
+msgstr ""
+
+msgctxt "#30165"
+msgid "Light Gun Aim"
+msgstr ""
+
+msgctxt "#30166"
+msgid "What aims in House of the Dead III, Virtua Cop 3 and Ghost Squad. Mouse: the mouse (or RetroArch's light gun) aims, left button fires, right button is the gun's button (pump, change weapon), middle button the pedal or fire rate. Analog Stick: the left stick or D-pad aims, R2 fires, L2 is the gun's button, L the pedal or fire rate, R shoots off the screen."
+msgstr ""
+
+msgctxt "#30167"
+msgid "Mouse"
+msgstr ""
+
+msgctxt "#30168"
+msgid "Analog Stick"
+msgstr ""
+
+msgctxt "#30169"
+msgid "Stick Aim Sensitivity"
+msgstr ""
+
+msgctxt "#30170"
+msgid "How fast the stick moves the aim with Light Gun Aim on Analog Stick, as fast across as up and down; at 100% a full tilt crosses the picture's height in about a second. The mouse aims where it points."
+msgstr ""
+
+msgctxt "#30171"
+msgid "50%"
+msgstr ""
+
+msgctxt "#30172"
+msgid "60%"
+msgstr ""
+
+msgctxt "#30173"
+msgid "70%"
+msgstr ""
+
+msgctxt "#30174"
+msgid "80%"
+msgstr ""
+
+msgctxt "#30175"
+msgid "90%"
+msgstr ""
+
+msgctxt "#30176"
+msgid "100%"
+msgstr ""
+
+msgctxt "#30177"
+msgid "110%"
+msgstr ""
+
+msgctxt "#30178"
+msgid "120%"
+msgstr ""
+
+msgctxt "#30179"
+msgid "130%"
+msgstr ""
+
+msgctxt "#30180"
+msgid "140%"
+msgstr ""
+
+msgctxt "#30181"
+msgid "150%"
+msgstr ""
+
+msgctxt "#30182"
+msgid "160%"
+msgstr ""
+
+msgctxt "#30183"
+msgid "170%"
+msgstr ""
+
+msgctxt "#30184"
+msgid "180%"
+msgstr ""
+
+msgctxt "#30185"
+msgid "190%"
+msgstr ""
+
+msgctxt "#30186"
+msgid "200%"
+msgstr ""
+
+msgctxt "#30187"
+msgid "Crosshair"
+msgstr ""
+
+msgctxt "#30188"
+msgid "Draws each player's aim over the picture, player 1 red, player 2 blue."
+msgstr ""
+
+msgctxt "#30189"
+msgid "Steering Response"
+msgstr ""
+
+msgctxt "#30190"
+msgid "How the left stick steers in OutRun 2, OutRun 2 SP, Maximum Tune 1 and 2, Crazy Taxi 3 and Ollie King. Linear: as the stick is pushed. Logarithmic: on a curve with less of the turn around the centre and steeper towards the ends, so a stick steers less twitchily; its shape is set by Steering Effect and Steering Inner Zone. The D-pad is not affected."
+msgstr ""
+
+msgctxt "#30191"
+msgid "Linear"
+msgstr ""
+
+msgctxt "#30192"
+msgid "Logarithmic"
+msgstr ""
+
+msgctxt "#30193"
+msgid "Steering Effect"
+msgstr ""
+
+msgctxt "#30194"
+msgid "With logarithmic Steering Response: how the rest of the turn rises towards full lock. Cubic is strong, Square weak."
+msgstr ""
+
+msgctxt "#30195"
+msgid "Cubic (Strong)"
+msgstr ""
+
+msgctxt "#30196"
+msgid "Square (Weak)"
+msgstr ""
+
+msgctxt "#30197"
+msgid "Steering Inner Zone"
+msgstr ""
+
+msgctxt "#30198"
+msgid "With logarithmic Steering Response: the share of the turn that rises evenly from the centre. Lower is calmer around the centre."
+msgstr ""
+
+msgctxt "#30199"
+msgid "35%"
+msgstr ""
+
+msgctxt "#30200"
+msgid "40%"
+msgstr ""
+
+msgctxt "#30201"
+msgid "45%"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Force Feedback Rumble"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Gives a Chihiro racing game's force feedback (OutRun 2, Maximum Tune) as rumble on port 1's pad, at this strength."
+msgstr ""
+
+msgctxt "#30204"
+msgid "75%"
+msgstr ""
