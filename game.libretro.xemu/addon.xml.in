@@ -20,5 +20,6 @@
 		<license>GPLv2</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.xemu</source>
+		<summary lang="en_GB">Microsoft - Xbox / Sega Chihiro (xemu)</summary>
 	</extension>
 </addon>
