@@ -20,6 +20,10 @@
 		<license>GPLv2</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.xemu</source>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
 		<summary lang="en_GB">Microsoft - Xbox / Sega Chihiro (xemu)</summary>
+		<description lang="en_GB">A port of the xemu Xbox emulator to libretro.[CR][CR]Needs the Xbox boot ROM (mcpx_1.0.bin) and BIOS (Complex_4627v1.03.bin) in the system directory. Xbox games must be XISO images.</description>
 	</extension>
 </addon>
